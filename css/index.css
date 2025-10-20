@@ -1,0 +1,69 @@
+html, body {
+    margin: 0;
+}
+
+.map {
+    position: relative;
+}
+
+.tile {
+    /* This allows me to specify height, width and position using units instead of multiples of 64 */
+    font-size: 64px; 
+    background-image: url(../img/tiles.png);
+    height: 1em;
+    width: 1em;
+    position: absolute;
+}
+
+.tile.floor { background-position: 0 0; }
+.tile.void { background-position: -2em -3em; }
+
+.tile.wall { background-position: -2em -3em; }
+.tile.wall.cnw { background-position: -7em -4em; }
+.tile.wall.cne { background-position: -6em -4em; }
+.tile.wall.cse { background-position: -6em -3em; }
+.tile.wall.csw { background-position: -7em -3em; }
+.tile.wall.cnw.cne { background-position: -9em -4em; }
+.tile.wall.csw.cse { background-position: -9em -3em; }
+.tile.wall.cne.cse { background-position: -6em -6em; }
+.tile.wall.cnw.csw { background-position: -7em -6em; }
+.tile.wall.cnw.cse { background-position: -10em -3em; }
+.tile.wall.cne.csw { background-position: -10em -2em; }
+.tile.wall.cnw.cne.csw { background-position: -10em -4em; }
+.tile.wall.cnw.cne.cse { background-position: -11em -4em; }
+.tile.wall.cne.cse.csw { background-position: -11em -5em; }
+.tile.wall.cse.csw.cnw { background-position: -10em -5em; }
+.tile.wall.cnw.cne.csw.cse { background-position: -9em -6em; }
+.tile.wall.n.w { background-position: -1em -2em; }
+.tile.wall.n.w.cse { background-position: -5em -2em; }
+.tile.wall.n { background-position: -2em -2em; }
+.tile.wall.n.cse { background-position: -6em -2em; }
+.tile.wall.n.csw { background-position: -7em -2em; }
+.tile.wall.n.cse.csw { background-position: -9em -2em; }
+.tile.wall.n.e { background-position: -3em -2em; }
+.tile.wall.n.e.csw { background-position: -8em -2em; }
+.tile.wall.w { background-position: -1em -3em; }
+.tile.wall.w.cne { background-position: -5em -4em; }
+.tile.wall.w.cse { background-position: -5em -3em; }
+.tile.wall.w.cne.cse { background-position: -5em -6em; }
+.tile.wall.e { background-position: -3em -3em; }
+.tile.wall.e.cnw { background-position: -8em -4em; }
+.tile.wall.e.csw { background-position: -8em -3em; }
+.tile.wall.e.cnw.csw { background-position: -8em -6em; }
+.tile.wall.s.w { background-position: -1em -4em; }
+.tile.wall.s.w.cne { background-position: -5em -5em; }
+.tile.wall.s { background-position: -2em -4em; }
+.tile.wall.s.cne { background-position: -6em -5em; }
+.tile.wall.s.cnw { background-position: -7em -5em; }
+.tile.wall.s.cne.cnw { background-position: -9em -5em; }
+.tile.wall.s.e { background-position: -3em -4em; }
+.tile.wall.s.e.cnw { background-position: -8em -5em; }
+.tile.wall.n.w.e { background-position: -4em -2em; }
+.tile.wall.w.e { background-position: -4em -3em; }
+.tile.wall.s.w.e { background-position: -4em -4em; }
+.tile.wall.n.s.w { background-position: -2em -5em; }
+.tile.wall.n.s { background-position: -2em -5em; }
+.tile.wall.n.s.e { background-position: -3em -5em; }
+.tile.wall.n.s.w.e { background-position: -4em -5em; }
+
+.tile.wire { background-position: -26em -3em; }
